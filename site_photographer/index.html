@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jennie | Photographer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <script src="main.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- STICKY HEADER -->
+     <header>
+        <div class="container">
+            <p class="logo"><a href="#home">JENNIE</a></p>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#photos">Photos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+     </header>
+    <header>
+        <div class="dropdown">
+            <p class="logo"><a href="#home">JENNIE</a></p>
+            <button class="dropbtn"><i class="fa-solid fa-bars"></i></button>
+            <div class="dropdown-content">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#photos">Photos</a>
+                <a href="#contact">Contact</a>
+                <a href="#contact">LOL</a>
+            </div>
+        </div>
+    </header>
+   
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <img src="media/girl_photographer.jpg" alt="photographer woman">
+        <div class="overlay">
+            <h1>PHOTOGRAPHER</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate ut facere quam aut atque expedita doloremque impedit, nostrum nobis consectetur at itaque officiis non pariatur a rerum. Nesciunt, est a!</p>
+            <div class="buttons">
+                <a><button>RESUME</button></a>
+                <a href="#contact"><button>HIRE ME</button></a>
+            </div>
+        </div>
+     </section>
+
+    <!-- ABOUT SECTION -->
+     <section id="about" class="about">
+        <div class="about-text">
+            <h2>ABOUT ME</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident suscipit, eaque molestias doloremque dolor veritatis. Facilis esse, deserunt nostrum accusamus explicabo eius eligendi dolore obcaecati nobis alias quae, optio maiores?</p><br>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus sed nemo in earum, inventore odit quae. Modi voluptas, beatae hic possimus at rerum impedit quibusdam! Porro adipisci consectetur iusto doloribus?</p>
+        </div>
+         <div class="about-image">
+            <img src="media/girl_photographer_2.jpg" alt="photographer woman 2">
+        </div>
+     </section>
+
+    <!-- PHOTOGRAPHS SECTION -->
+     <section id="photos" class="photos-section">
+         <h2>PHOTOGRAPHS</h2>
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad cumque dignissimos nihil consequatur necessitatibus delectus aspernatur minima eos laudantium ullam. Impedit a alias sint doloribus aut hic ullam repudiandae harum?</p>
+         <div class="photo-grid">
+            <div class="photo-item">
+                <img src="media/photo_1.jpg" alt="Old Man Photography">
+                <div class="overlay-btn"><button>See Closely</button></div>
+            </div>
+            <div class="photo-item">
+                <img src="media/photo_2.jpg" alt="Old Man Photography 2">
+                 <div class="overlay-btn"><button>See Closely</button></div>
+            </div>
+            <div class="photo-item">
+                <img src="media/photo_3.jpg" alt="Abstract Photography">
+                  <div class="overlay-btn"><button>See Closely</button></div>
+            </div>
+            <div class="photo-item">
+                <img src="media/photo_4.jpg" alt="Horses Photography">
+                <div class="overlay-btn"><button>See Closely</button></div>
+            </div>
+         </div>
+         <div class="button-dots">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+         </div>
+         <div id="lightbox" class="lightbox">
+            <span class="close">&times;</span>
+            <img class="lightbox-img" src="" alt="Full Image">
+        </div>
+     </section>
+
+    <!-- CONTACT SECTION -->
+    <footer id="contact" class="footer">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut assumenda distinctio minima rerum excepturi dolor expedita?  Ut assumenda distinctio minima. Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="social-links">
+            <button id="openPopup">E-MAIL</button>
+            <a href="#a">LINKEDIN</a>
+            <a href="#a">BEHANCE</a>
+            <a href="#a">INSTAGRAM</a>
+            <a href="#a">AWWWARDS</a>
+        </div>
+        <p class="footer-copy">Copyright 2025 © Gizem Çınar</p>
+        <h2 class="footer-bg-text">GET IN TOUCH</h2>
+        <div class="popup-bg" id="popupBg">
+            <div class="popup">
+                <h2>SEND MAIL</h2>
+                <input type="email" placeholder="Enter your e-mail" required>
+                <textarea placeholder="Write your message..." required></textarea>
+                <button class="submit-btn">Send</button><br>
+                <button class="close-btn" id="closePopup">Close</button>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
